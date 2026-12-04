@@ -6,12 +6,12 @@ Balancing authorities analyzed: **6**
 
 | Rank | BA | MEF (kg/MWh) | AEF (kg/MWh) | rank shift (avg→marg) |
 |---:|---|---:|---:|---:|
-| 1 | CISO | -34 | 179 | +1 |
-| 2 | BPAT | 13 | 56 | -1 |
-| 3 | ERCO | 125 | 328 | +1 |
-| 4 | ISNE | 307 | 263 | -1 |
-| 5 | SOCO | 422 | 428 | +0 |
-| 6 | MISO | 485 | 454 | +0 |
+| 1 | CISO | -60 | 183 | +1 |
+| 2 | BPAT | 15 | 56 | -1 |
+| 3 | ERCO | 120 | 326 | +1 |
+| 4 | ISNE | 310 | 253 | -1 |
+| 5 | SOCO | 394 | 413 | +0 |
+| 6 | MISO | 517 | 424 | +0 |
 
 ## Rank inversions (average-based analysis gets these wrong)
 
